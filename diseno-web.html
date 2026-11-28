@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diseño web · María Martínez</title>
+<meta name="description" content="Proyectos de diseño web y UX/UI de María Martínez Rodríguez.">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<nav class="menu" aria-label="Principal">
+  <a class="menu__logo" href="index.html" aria-label="Inicio"><img src="img/logo.png" alt="Logo de María Martínez"></a>
+  <ul class="menu__enlaces">
+    <li><a href="index.html#trabajo" aria-current="page">Trabajo</a></li>
+    <li><a href="index.html#sobre-mi">Sobre mí</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <a class="boton boton--negro" href="#contacto">Hablemos <span class="flecha">→</span></a>
+</nav>
+
+<header class="portada portada--corta">
+  <div class="portada__contenido">
+    <a class="volver" href="index.html#trabajo"><span class="flecha">→</span> Todo el trabajo</a>
+    <p class="portada__saludo">01 · 2 proyectos</p>
+    <h1 class="portada__titulo">Diseño<br>web<span class="punto">.</span></h1>
+    <ul class="etiquetas"><li>Diseño web</li><li>UX/UI</li><li>Desarrollo</li><li>WordPress</li></ul>
+  </div>
+  <div class="portada__lateral" aria-hidden="true"></div>
+  <p class="portada__nombre">María Martínez Rodríguez</p>
+</header>
+
+<main class="proyectos">
+  <div class="envoltura">
+    <article class="proyecto aparece">
+      <div>
+        <div class="proyecto__imagen"><img src="img/la-sardana.jpg" alt="Web de Restaurant La Sardana en ordenador y móvil"></div>
+        <div class="proyecto__extra">
+          <div class="proyecto__imagen proyecto__imagen--entera"><img src="img/la-sardana-qr.jpg" alt="Cartel con código QR de La Sardana"></div>
+          <div class="dato-destacado"><b>4</b><span>idiomas en la carta</span><b>100%</b><span>de los platos con foto propia</span></div>
+        </div>
+      </div>
+      <div>
+        <p class="proyecto__num">01</p>
+        <h2 class="proyecto__nombre">Restaurant La Sardana</h2>
+        <p class="proyecto__tipo">Diseño y desarrollo web · Cartel con código QR</p>
+        <p class="proyecto__texto">Web para un restaurante de tapas en Andorra la Vella, con carta digital en cuatro idiomas y fotografía propia de cada plato. Incluye el cartel con código QR para las mesas.</p>
+        <ul class="herramientas"><li>WordPress</li><li>Illustrator</li></ul>
+        <a class="boton boton--negro" href="https://restaurantlasardana.ad" target="_blank" rel="noopener">Visitar web <span class="flecha">→</span></a>
+      </div>
+    </article>
+
+    <article class="proyecto aparece">
+      <div class="proyecto__imagen"><img src="img/type-in-pack.jpg" alt="Pantallas de la plataforma Type in pack"></div>
+      <div>
+        <p class="proyecto__num">02</p>
+        <h2 class="proyecto__nombre">Type in pack</h2>
+        <p class="proyecto__tipo">Diseño UX/UI · Identidad visual</p>
+        <p class="proyecto__texto">Plataforma digital para ayudar a los diseñadores a elegir tipografías para proyectos de packaging: identidad de la marca, recorrido del usuario y diseño de las pantallas.</p>
+        <ul class="herramientas"><li>Adobe XD</li><li>Illustrator</li><li>Photoshop</li><li>InDesign</li></ul>
+      </div>
+    </article>
+  </div>
+</main>
+
+<nav class="siguiente aparece" aria-label="Siguiente apartado">
+  <a href="diseno-grafico.html"><div><small>Siguiente</small><strong>Diseño gráfico</strong></div><span class="flecha">→</span></a>
+</nav>
+
+<footer class="contacto" id="contacto">
+  <div class="envoltura">
+    <h2 class="contacto__titulo">¿Creamos algo<br>juntos<span class="punto">?</span></h2>
+    <div class="contacto__datos">
+      <a href="mailto:meerymartinez98@gmail.com">meerymartinez98@gmail.com</a>
+    </div>
+    <div class="contacto__pie">
+      <img src="img/logo.png" alt="">
+      <span>© 2026 María Martínez Rodríguez</span>
+    </div>
+  </div>
+</footer>
+
+<script src="animaciones.js"></script>
+</body>
+</html>
