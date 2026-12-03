@@ -300,3 +300,35 @@ a{color:inherit;text-decoration:none}
   .marca__logos-claro{border-radius:0}
   .marca__texto{padding-top:50px}
 }
+/* ---------- Página de proyecto: Casa Brito ---------- */
+.marca--brito .marca__principal{background:#F7EEDF;color:#995033;padding-bottom:70px}
+.marca--brito .marca__logo{width:min(46%,520px);margin-top:46px}
+.marca--brito .marca__patron{height:210px;background:#995033 url("img/brito/patron.png") center/auto 180px repeat-x}
+.marca--brito .marca__version--terracota{background:#995033}
+.marca--brito .marca__version--crema{background:#F7EEDF}
+.marca--brito .marca__version--negro{background:#8FA43F}
+.marca--brito .marca__version img{width:44%}
+.marca--brito .marca__paleta{background:#fff}
+.marca--brito .marca__paleta h2,.marca__tipos h2{color:#995033}
+.marca--brito .marca__fotos{border-radius:0}
+.marca--brito .marca__fotos img{aspect-ratio:3/2}
+.marca__tipos{background:#F7EEDF;padding:70px 34px 80px;border-radius:0 0 var(--radio) var(--radio)}
+.marca__tipos h2{font-weight:900;text-transform:uppercase;font-size:clamp(26px,3.4vw,40px);text-align:center;margin-bottom:46px}
+.marca__tipos-fila{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.marca__tipo-nombre{font-weight:900;font-size:22px;color:#523C24;border-bottom:1.5px solid rgba(82,60,36,.25);padding-bottom:12px;margin-bottom:22px}
+.marca__tipo-nombre small{font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#995033;margin-left:10px}
+.marca__tipo-muestras{display:flex;flex-wrap:wrap;align-items:center;gap:10px 26px}
+.marca__tipo-muestras img{height:54px;width:auto}
+.marca__sans{font-family:'Source Sans 3',sans-serif;font-size:22px;line-height:1.6;color:#523C24}
+.marca__sans i{color:#995033}
+.marca__nota{font-size:14px;color:var(--gris);font-style:italic;margin-top:14px}
+@media (max-width:860px){
+  .marca--brito .marca__logo{width:70%;margin-top:40px}
+  .marca--brito .marca__patron{height:150px;background-size:auto 130px}
+  .marca--brito .marca__version{aspect-ratio:16/9}
+  .marca--brito .marca__version img{width:36%}
+  .marca__tipos{padding:50px 18px 56px}
+  .marca__tipos-fila{grid-template-columns:1fr;gap:36px}
+  .marca__tipo-muestras img{height:40px}
+  .marca__sans{font-size:18px}
+}
