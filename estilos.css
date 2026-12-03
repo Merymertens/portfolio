@@ -247,3 +247,7 @@ a{color:inherit;text-decoration:none}
 .sobre__titulo{margin-bottom:48px}
 .sobre__intro .sobre__texto:first-child{margin-top:0}
 @media (max-width:860px){.sobre__titulo{margin-bottom:32px}}
+
+.proyecto__extra--carta{grid-template-columns:1fr}
+.proyecto__extra--carta .proyecto__imagen{aspect-ratio:3/2}
+.proyecto__texto + .proyecto__texto{margin-top:12px}
