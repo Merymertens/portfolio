@@ -332,3 +332,5 @@ a{color:inherit;text-decoration:none}
   .marca__tipo-muestras img{height:40px}
   .marca__sans{font-size:18px}
 }
+/* Frase de Community manager */
+.lema{font-weight:900;font-size:clamp(30px,4.4vw,58px);line-height:1.08;letter-spacing:-.01em;color:var(--turquesa);max-width:900px;margin:0 0 70px}
