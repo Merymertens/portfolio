@@ -334,3 +334,16 @@ a{color:inherit;text-decoration:none}
 }
 /* Frase de Community manager */
 .lema{font-weight:900;font-size:clamp(30px,4.4vw,58px);line-height:1.08;letter-spacing:-.01em;color:var(--turquesa);max-width:900px;margin:0 0 70px}
+
+/* ---------- Redes: cuenta destacada ---------- */
+.red__texto{color:var(--gris);font-size:16px;line-height:1.6;margin-top:10px;max-width:430px}
+.red__dato{margin-top:18px}
+.red__dato b{display:block;font-size:clamp(32px,3.6vw,50px);font-weight:900;line-height:1;color:var(--turquesa)}
+.red__dato span{font-size:14px;font-weight:700}
+.red--ancha .red__cifra{margin-top:0}
+@media (min-width:861px){
+  .red--ancha{grid-column:1/-1;flex-direction:row;align-items:center}
+  .red--ancha img{width:58%}
+  .red--ancha .red__info{padding:40px 48px 40px 20px}
+  .red--ancha .red__nombre{font-size:clamp(26px,2.6vw,36px)}
+}
